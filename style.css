@@ -1,20 +1,21 @@
-.container{
-    display: flex;
-    height: 600px;
+.gridcontainer{
+    display:grid;
     width: 1000px;
-    background : yellow;
-    border: 1px solid black;
-    text-align: center;
-    flex-wrap: wrap;
-    justify-content: center;
-    justify-content: space-between;
-    align-items: center;
-
+    height:500px;
+    text-align:center;
+    align-content: center;
+    background-color: aqua;
+    border:2px;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(3,1fr);
 }
-.item{
+.griditem{
+    width:100px;
+    color: black;
+    background-color:pink;
     height: 100px;
-    width: 300px;
-    border: 1px solid black;
-    background-color: blue;
-    text-align: center;
+    border: 2px;
+    text-align:center;
+    align-content:center;
+
 }
