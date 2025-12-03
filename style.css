@@ -1,4 +1,6 @@
 .gridcontainer{
+     grid-auto-columns:60px  ;
+    justify-content: center ;
     display:grid;
     width: 1000px;
     height:500px;
@@ -6,8 +8,8 @@
     align-content: center;
     background-color: aqua;
     border:2px;
-    grid-template-columns: repeat(4,1fr);
-    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(4,100px);
+    grid-template-rows: repeat(3,100px);
 }
 .griditem{
     width:100px;
@@ -17,5 +19,4 @@
     border: 2px;
     text-align:center;
     align-content:center;
-
 }

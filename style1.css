@@ -1,0 +1,13 @@
+/*320px-small phones
+480px-large phones
+768ox-tablets
+1080px-small laptops
+1200px-desktop*/
+li{
+    list-style: none;
+    text-decoration: none;
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+}
